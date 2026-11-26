@@ -16,8 +16,8 @@ ClauseLock moves every calculation and policy gate into a deterministic TypeScri
 ## Live Demo & Verification
 
 - **Live Jira & Confluence App ID**: `ari:cloud:ecosystem::app/137b7759-63ef-4925-9416-a21557a2a5d8` (`Runs on Atlassian` eligible, `production` + `development`)
-- **Demo Video**: Pending YouTube URL update
-- **Shareable Installation Link**: Pending Developer Console distribution update
+- **Demo Video**: [https://www.youtube.com/watch?v=EmCrSPznn9I](https://www.youtube.com/watch?v=EmCrSPznn9I)
+- **Shareable Installation Link**: `https://developer.atlassian.com/console/install/137b7759-63ef-4925-9416-a21557a2a5d8?signature=AYABeG%2BEwVZmwJrYmXPwnVzEeT8AAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBAHGiEs2Y0IavSDJeQD%2BxOgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDIHzNkH5O%2BwNYKPGIwIBEIA7wqfD1UsTklyuHd57zRUmgOvbcoZcPsPcGYQIkepMRZExGKk3BhrPAA6tF6xyGj7NCCZhTDOLpYADuS8AB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHvw6p5XAKtDbSZQBb6YELgAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMKQDj2M%2BlyKJ9FDbjAgEQgDtt9P%2B5%2FDkC0pHXg7QNQsDYwdpTS5%2Bqc4Jqu5zeqYaQHbznZSp7%2F%2FhOn3EmTB7QeXJ%2BKnD%2BaLpFXQsXnwAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASDrmNSxAtKWr%2FLBWVNdwsYAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAx4KXRCQ6%2FZ3%2F77U3MCARCAOzbovR%2FGeBnF55VmMW9rOhAOZGCLFOsJCx2Akl6nc7sKzJAJ5kpatLcteYD0jclBN0Od3kGgkfusccGcAgAAAAAMAAAQAAAAAAAAAAAAAAAAAFBs8%2B81ihyvzfCsspKsfKj%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADLO1Kl4fatf2JozBzcTSSRbsoV6n52wwiRgh2Qkcux4YTarFBFOkG06aWEi5CBwR0HBM2qPz4cG2uVIFyBeh7cCqUs%3D&product=jira`
 - **Privacy Policy**: [PRIVACY.md](./PRIVACY.md)
 
 ## Key Capabilities

@@ -6,5 +6,5 @@
 - **Unit Tests**: `10/10` passing (`npm test`), `0` TypeScript errors, `forge lint` passing (`0` issues)
 - **GitHub Repo**: `https://github.com/princejain756/clauselock`
 - **Privacy Policy**: `https://github.com/princejain756/clauselock/blob/main/PRIVACY.md`
-- **YouTube Demo**: Updating after Studio publish verification
-- **Shareable Install Link**: Updating after Developer Console Distribution enablement
+- **YouTube Demo**: `https://www.youtube.com/watch?v=EmCrSPznn9I` (`@princejain756`, `Public`, `oEmbed` HTTP 200)
+- **Shareable Install Link**: Generated via Atlassian Developer Console Distribution (`product=jira`, KMS-signed URL in `README.md`)
