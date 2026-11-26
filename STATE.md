@@ -7,4 +7,4 @@
 - **GitHub Repo**: `https://github.com/princejain756/clauselock`
 - **Privacy Policy**: `https://github.com/princejain756/clauselock/blob/main/PRIVACY.md`
 - **YouTube Demo**: `https://www.youtube.com/watch?v=EmCrSPznn9I` (`@princejain756`, `Public`, `oEmbed` HTTP 200)
-- **Shareable Install Link**: Generated via Atlassian Developer Console Distribution (`product=jira`, KMS-signed URL in `README.md`)
+- **Devpost Submission**: `https://devpost.com/software/clauselock` (`Submitted`, `Apps for Business Teams` + `Best apps with Teamwork Graph integration`)
